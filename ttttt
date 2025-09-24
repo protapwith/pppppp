@@ -1,0 +1,6 @@
+#EXTINF:-1 group-title="Special" tvg-logo="",T sports
+https://aynapubluc.vercel.app/api/stream/fc95d30e-5323-4c12-bb38-7a1e3f04acc2.m3u8
+
+
+#EXTINF:-1 group-title="Special" tvg-logo="",Star sports 1
+https://starsportshindiii.pages.dev/index.m3u8
